@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.25
+	github.com/aws/aws-sdk-go-v2/config v1.33.26
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.51.3
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/labstack/echo-jwt/v4 v4.4.0
