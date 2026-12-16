@@ -3,7 +3,7 @@ WORKDIR /app
 COPY ./server .
 RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o ./aws-secrets-manager-ui .;
 
-FROM alpine:latest@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+FROM alpine:latest@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 RUN apk --no-cache add ca-certificates
 # Run as non-root user (numeric UID so Kubernetes can verify runAsNonRoot)
 RUN addgroup -g 1000 -S app && adduser -u 1000 -S -G app -H -h /app app
